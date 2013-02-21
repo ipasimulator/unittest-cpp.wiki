@@ -1,6 +1,11 @@
 UnitTest++ is a lightweight unit testing framework for C++.
 
-It was designed to do test-driven development on a wide variety of platforms. Simplicity, portability, speed, and small footprint are all very important aspects of UnitTest++.
+It was designed to do test-driven development on a wide variety of platforms. The primary drivers are four-fold:
+
+* Simplicity
+* Portability
+* Speed (both compilation and runtime)
+* Small footprint
 
 UnitTest++ is free software. You may copy, distribute, and modify it under the terms of the license contained in the file COPYING distributed with this package. This license is the same as the MIT/X Consortium license.
 
