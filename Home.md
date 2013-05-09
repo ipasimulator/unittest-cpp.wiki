@@ -9,7 +9,7 @@ It was designed to do test-driven development on a wide variety of platforms. Th
 
 Documentation
 -------------
-[Building UnitTest++ using CMake](wiki/building-with-cmake)
+[Building UnitTest++ using CMake](wiki/Building-UnitTest++-With-CMake)
 
 Legacy Sourceforge Documentation
 --------------------------------
