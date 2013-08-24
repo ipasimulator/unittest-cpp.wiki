@@ -1,6 +1,3 @@
-Building UnitTest++ With CMake
-==============================
-
 While there are some bundled makefiles and projects, UnitTest++ is primarily built and supported using [CMake](http://cmake.org). This guide assumes you have already downloaded and installed CMake, and that you have already downloaded the UnitTest++ source.
 
 
