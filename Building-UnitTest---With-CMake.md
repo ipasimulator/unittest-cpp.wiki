@@ -10,11 +10,9 @@ Once you've obtained the UnitTest++ source, you can use the empty 'builds' folde
     cmake -G "<Choose a valid generator>" ../
     cmake --build ./
 
-Once it is built you will want to run the self-tests...
+This will build the library and the self-tests, and also run the self-tests.
 
-    ctest ./
-
-...and then, if you understand what CMake does (or are just reckless), and you'd like to run the install step:
+Then, if you already understand what CMake does (or are just reckless), and you'd like to run the install step:
 
     cmake --build ./ --target install
 
