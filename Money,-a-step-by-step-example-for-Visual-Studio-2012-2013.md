@@ -1,12 +1,20 @@
 # 0. Setting up your project
-Before we can begin development we need to create project. Project creation, layout and methods are all very personal. This is just my way and you can follow this method or not. Most of this should be old news to you anyway. As a bonus you get a mini tutorial for [CMake](http://www.cmake.org/).
+
+In my opinion, with access to source control and your compiler you should be able to build any application you have the source to. No arcane batch files, no hunting around other dev's PCs for various shared libraries. UnitTest++ extends that rule by requiring you to have something that will build your project files for consumption by your compiler. This is [CMake](http://www.cmake.org/). So we need to install CMake. On Windows you can download an installer from the developers website. For MacOS users with Homebrew I am reliably informed you can use `brew install cmake` and Ubuntu it is `sudo apt-get install cmake`. If you use a different flavour of Linux then change `apt-get` to your package manager of choice.
+
+Before we can begin development we need to create a project. Project creation, layout and methods are all very personal. This is just my way and you can follow this method or not. Most of this should be old news to you anyway. 
 * Open up bash (or your favourite command line editor of choice) and navigate to where you do your development. I will use the `Documents\Visual Studio 2012\Projects\`. 
 * Create a git project and call it `Money`. This is done easily by typing `git init Money`. You should be given a message that Git has initialized an empty repository for you.
 * Change into that directory.
 * Still at the command prompt type `git submodule add git://github.com/unittest-cpp/unittest-cpp.git ext/unittest++`. This will add UnitTest as a submodule to your Money project.
 * Now commit this admittedly minor change. I commit often.
 * Now create a CMakeLists.txt. In Windows a quick way of opening an explorer window is to type `start .` followed by <kbd>Enter</kbd>.
-* Into this we need to add the 
+* Into this we need to add the standard boiler plate code for CMake: The minimum version allowed and the project title.
+```
+CMAKE_MINIMUM_REQUIRED(VERSION 2.8)
+PROJECT(Money)
+```
+To this we then need to tell CMake that there is an third party library to compile. Add the following line to CMakeList:
 
 ---
 
