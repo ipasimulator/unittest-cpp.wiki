@@ -9,14 +9,9 @@ It was designed to do test-driven development on a wide variety of platforms. Th
 
 Documentation
 -------------
+
 [Building UnitTest++ using CMake](wiki/Building-UnitTest++-With-CMake)
+
 [Writing and Running Your First Test](wiki/Writing-and-Running-Your-First-Test)
-
-Legacy Sourceforge Documentation
---------------------------------
-Items in this section are still in the process of being updated.
-
-* [Getting Started](http://unittest-cpp.sourceforge.net/UnitTest++.html)
-* [Money Tutorial](http://unittest-cpp.sourceforge.net/money_tutorial/)
 
 
