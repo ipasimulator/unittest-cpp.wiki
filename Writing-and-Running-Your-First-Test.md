@@ -43,9 +43,19 @@ int main(int, const char *[])
 }
 ```
 
-The `TEST` token is a C-style macro that introduces a test case named 'Sanity'. The `CHECK_EQUAL` token is, similarly, a macro. In this case we are asserting that, for the test to pass, 1 must be equal to 1. Running this test program should output:
+The `TEST` token is a C-style macro that introduces a test case named 'Sanity'. The `CHECK_EQUAL` token is, similarly, a macro. In this case it is asserting that, for the test to pass, 1 must be equal to 1. Running this test program should output:
 
 ```
 Success: 1 tests passed.
 Test time: 0.00 seconds.
 ```
+
+If you want to doubly check the sanity of things, we can make our test fail by changing `CHECK_EQUAL(1, 1)` to `CHECK_EQUAL(1, 2)`. Run this and you should now see something like this:
+
+```
+main.cpp:6:1: error: Failure in Sanity: Expected 1 but was 2
+FAILURE: 1 out of 1 tests failed (1 failures).
+Test time: 0.00 seconds.
+```
+
+The exact output will vary somewhat based on your environment.
