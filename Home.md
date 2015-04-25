@@ -14,4 +14,7 @@ Documentation
 
 [[Writing and Running Your First Test]]
 
+[[Writing More Tests With the Bowling Game Kata]]
+
+[[Macro Reference]]
 
