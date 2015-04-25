@@ -58,4 +58,4 @@ FAILURE: 1 out of 1 tests failed (1 failures).
 Test time: 0.00 seconds.
 ```
 
-The exact output will vary somewhat based on your environment.
+The exact output will vary somewhat based on your environment. What is perhaps most important, however, is that the OS exit code will be non-zero, indicating a failure to your toolchain. `UnitTest::RunAllTests()` returns the number of failures that occurred during the run.
