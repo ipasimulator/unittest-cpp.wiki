@@ -124,5 +124,5 @@ SUITE(BowlingGameTest)
 }
 ```
 
-Tests still run and pass, and we've eliminated some duplication. Let's move on to [[Writing More Tests With the Bowling Game Kata: Test Three]].
+Tests still run and pass, and we've eliminated some duplication. Let's move on to [[Writing More Tests With the Bowling Game Kata: Tests Three Through Five]].
 
