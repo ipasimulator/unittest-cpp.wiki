@@ -1,0 +1,51 @@
+Let's assume that, whatever compiler / IDE / build system you're using, you know how to include the headers and libraries built in [Building UnitTest++ using CMake](wiki/Building-UnitTest++-With-CMake). There are too many build systems to cover here, and is not the purpose of this guide.
+
+Examples 
+
+Creating Your Test Executable Main
+------------------------------------
+
+The most basic main function you can write that will run your unit tests will look something like this:
+
+```cpp
+// main.cpp -- take 1
+#include "UnitTest++/UnitTest++.h"
+
+int main(int, const char *[])
+{
+   return UnitTest::RunAllTests();
+}
+```
+
+If this compiles and links, you can now run and you should get output resembling this:
+
+```
+Success: 0 tests passed.
+Test time: 0.00 seconds.
+```
+
+Adding a Sanity Test
+----------------------
+If you ran the self-tests bundled with UnitTest++, we should be pretty comfortable that everything is working okay at this point. However, the next thing I usually like to do is add a "sanity test".
+
+```cpp
+// main.cpp -- take 2
+#include "UnitTest++/UnitTest++.h"
+
+TEST(Sanity) 
+{
+   CHECK_EQUAL(1, 1);
+}
+
+int main(int, const char *[])
+{
+   return UnitTest::RunAllTests();
+}
+```
+
+The `TEST` token is a C-style macro that introduces a test case named 'Sanity'. The `CHECK_EQUAL` token is, similarly, a macro. In this case we are asserting that, for the test to pass, 1 must be equal to 1. Running this test program should output:
+
+```
+Success: 1 tests passed.
+Test time: 0.00 seconds.
+```
