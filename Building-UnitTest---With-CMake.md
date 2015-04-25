@@ -16,9 +16,4 @@ Then, if you already understand what CMake does (or are just reckless), and you'
 
     cmake --build ./ --target install
 
-Note this might require a `sudo` in *nix or an Administrative Command Prompt on Windows.
-
-In More Detail
---------------
-
-_coming soon_
+This will install the headers and built libs to the `CMAKE_INSTALL_PREFIX`. Note this might require a `sudo` in *nix or an Administrative Command Prompt on Windows depending on your system configuration.
