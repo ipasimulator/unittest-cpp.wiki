@@ -10,8 +10,8 @@ It was designed to do test-driven development on a wide variety of platforms. Th
 Documentation
 -------------
 
-[Building UnitTest++ using CMake](wiki/Building-UnitTest++-With-CMake)
+[[Building Using CMake]]
 
-[Writing and Running Your First Test](wiki/Writing-and-Running-Your-First-Test)
+[[Writing and Running Your First Test]]
 
 
