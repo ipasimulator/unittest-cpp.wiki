@@ -26,8 +26,8 @@ TEST(MyTest)
 class MyFixture
 {
 public:
-   MyFixture() { // setup goes here }
-   ~MyFixture() { // teardown goes here }
+   MyFixture() { /* setup goes here */ }
+   ~MyFixture() { /* teardown goes here */ }
 };
 
 TEST_FIXTURE(MyFixture, MyFixtureTest)
