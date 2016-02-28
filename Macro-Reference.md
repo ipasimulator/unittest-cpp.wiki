@@ -70,4 +70,24 @@ CHECK_CLOSE(0.025000000000000020, (1.0 / 40.0), 0.000000000000000001); // fails
 
 `CHECK_ARRAY2D_CLOSE(expected, actual, rows, columns, tolerance)`: Like `CHECK_ARRAY_CLOSE` but for two-dimensional arrays.
 
+Miscellaneous
+----------------
+`REQUIRE`: Requires the following CHECK or block of CHECK statements to pass, ending the test early if one does not.
+
+```cpp
+REQUIRE CHECK(!container.empty()); // test fails and ends here if container is empty
+
+CHECK_EQUAL(2, *container.begin()); // check only runs if container is not empty
+```
+
+```cpp
+REQUIRE
+{
+   CHECK(pointer1);  // test fails and ends here if pointer1 is null
+   CHECK(pointer2);  // test fails and ends here if pointer2 is null
+}
+
+CHECK_EQUAL(*pointer1, *pointer2); // check only runs if both pointers are non-null
+```
+
 
