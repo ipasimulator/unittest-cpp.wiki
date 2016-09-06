@@ -16,5 +16,5 @@ Documentation
 
 [[Writing More Tests With the Bowling Game Kata]]
 
-[[Macro Reference]]
+[[Macro and Parameter Reference]]
 
