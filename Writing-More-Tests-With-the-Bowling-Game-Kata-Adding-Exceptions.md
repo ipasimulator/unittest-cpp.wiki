@@ -51,4 +51,4 @@ Any test case (or fixture code) in UnitTest++ that throws an uncaught exception 
     }
 ```
 
-You now know a lot of what you need to know to use UnitTest++. For more documentation see the [[Macro Reference]] or, when in doubt, refer to the source code.
+You now know a lot of what you need to know to use UnitTest++. For more documentation see the [[Macro and Parameter Reference]] or, when in doubt, refer to the source code.
