@@ -102,4 +102,4 @@ SUITE(BowlingGameTest)
 }
 ```
 
-The test passes and we're ready to move on to [[Writing More Tests With the Bowling Game Kata: Test Two]].
+The test passes and we're ready to move on to [[Writing More Tests With the Bowling Game Kata Test Two]].
