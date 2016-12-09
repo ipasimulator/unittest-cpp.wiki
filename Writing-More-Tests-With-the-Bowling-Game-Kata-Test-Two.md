@@ -56,7 +56,7 @@ private:
 };
 ```
 
-Hooray, two tests coded and passing. But, there's a lot of duplication between the two; specifically, the creation of the `Game` object and the for loops. Let's see if we can clean up those tests a big before we move on. This is where fixtures come in.
+Hooray, two tests coded and passing. But, there's a lot of duplication between the two; specifically, the creation of the `Game` object and the for loops. Let's see if we can clean up those tests a bit before we move on. This is where fixtures come in.
 
 ```cpp
 SUITE(BowlingGameTest)
