@@ -12,6 +12,8 @@ Documentation
 
 [[Building Using CMake]]
 
+[[Adding into a CMake Project]]
+
 [[Writing and Running Your First Test]]
 
 [[Writing More Tests With the Bowling Game Kata]]
