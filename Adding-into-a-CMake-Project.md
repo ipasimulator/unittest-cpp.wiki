@@ -23,6 +23,6 @@ UnitTest++'s `UnitTest++Config.cmake` defines the `UTPP_INCLUDE_DIRS` helper var
 
 You should use this variable to add the include path for your unit test executables:
 
-    include_directories(UTPP_INCLUDE_DIRS)
+    include_directories(${UTPP_INCLUDE_DIRS})
 
 Now you should be able to build and test!
